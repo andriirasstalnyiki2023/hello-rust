@@ -1,0 +1,10 @@
+/target/
+Cargo.toml.orig
+Cargo.lock.orig
+**/*.rs.bk
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
