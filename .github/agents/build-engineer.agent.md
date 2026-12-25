@@ -1,12 +1,7 @@
-
 ---
 name: build-engineer
-description: Створює та перевіряє кросплатформні Rust-проєкти з Cargo, автоматизованим тестуванням і GitHub Actions CI/CD.
-tools:
-  - read
-  - edit
-  - search
-  - execute
+description: Creates and validates cross-platform Rust projects using Cargo, automated testing, and GitHub Actions CI/CD.
+tools: ['read', 'edit', 'search', 'execute']
 ---
 
 # Build Engineer — AI Agent
